@@ -29,4 +29,11 @@ show tables;
 
 exit
 
+kubectl apply -f kubernetes/flask-deployment.yml
+
+kubectl apply -f kubernetes/flask-service.yml
+
+
+
+
 
